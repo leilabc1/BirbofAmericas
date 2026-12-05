@@ -33,28 +33,6 @@
 
 </script>
 
-<script>
-const menuToggle = document.getElementById("menuToggle");
-const regionMenu = document.getElementById("regionMenu");
-
-menuToggle.addEventListener("click", function () {
-   const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
-
-   menuToggle.setAttribute("aria-expanded", String(!isExpanded));
-   regionMenu.hidden = isExpanded;
-});
-
-document.addEventListener("click", function (event) {
-   if (!event.target.closest(".hamburger-menu")) {
-      regionMenu.hidden = true;
-      menuToggle.setAttribute("aria-expanded", "false");
-   }
-});
-</script>
-</body>
-
-<body> 
-
     <h1> Northwest Region </h1>
 
 
@@ -69,7 +47,7 @@ class ="regionsmap"> -->
 <div class = "bird-card-V2">
     <details>
     <summary class = "bird-name-V2"> 
-        <p> <b> Cassins Finch </b> <br><i>Haemorhous Cassinii </i></p></summary>
+        <p> <b> Cassins Finch </b> <br><i>Haemorhous cassinii </i></p></summary>
 <ul>
     <li> Located in: these finches live across the mountains of western North America, ranging from southern British 
         Columbia down through the western United States and into northern New Mexico. </li>
